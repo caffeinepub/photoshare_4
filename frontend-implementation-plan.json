@@ -1,0 +1,22 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Change 'world' to 'moment' in page title",
+  "requirements": [
+    {
+      "id": "REQ-6",
+      "summary": "Update the page title in frontend/index.html from 'SnapShare — Share Your World' to 'SnapShare — Share Your Moment'",
+      "acceptanceCriteria": [
+        "The browser tab title reads 'SnapShare — Share Your Moment'.",
+        "The word 'World' no longer appears in the page title tag."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/index.html",
+          "operation": "modify",
+          "description": "Change the <title> element text from 'SnapShare — Share Your World' to 'SnapShare — Share Your Moment'"
+        }
+      ]
+    }
+  ]
+}

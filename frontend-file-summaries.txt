@@ -1,0 +1,18 @@
+{
+  "frontend/src/App.tsx": "Root app component that composes the full page layout — Header, hero banner, conditional UploadPhoto for authenticated users, PhotoGallery for all visitors, Footer, ProfileSetupModal for first-time users, and a Toaster for notifications.",
+  "frontend/src/components/Header.tsx": "Sticky top navigation bar with the SnapShare logo/brand, a community gallery label, the authenticated user's display name, and a Sign In / Sign Out button using Internet Identity.",
+  "frontend/src/components/ProfileSetupModal.tsx": "Modal dialog shown to first-time authenticated users prompting them to enter a display name, using the useSaveCallerUserProfile mutation and preventing dismissal until saved.",
+  "frontend/src/components/UploadPhoto.tsx": "Photo upload card for authenticated users with drag-and-drop or file-picker, optional title/description fields, upload progress bar, and preview — calls the useUploadPhoto mutation.",
+  "frontend/src/components/PhotoGallery.tsx": "Responsive 4-column grid gallery that fetches all photos via useGetAllPhotos, shows skeleton loaders, empty state, and error state, rendering a PhotoCard for each photo.",
+  "frontend/src/components/PhotoCard.tsx": "Individual photo card displaying the image (via ExternalBlob.getDirectURL), title, description, uploader name/principal, upload date, and a Download button that fetches bytes and triggers a browser download.",
+  "frontend/src/components/Footer.tsx": "Site footer with copyright year, and a \"Built with ♥ using caffeine.ai\" attribution link with UTM tracking.",
+  "frontend/src/hooks/useGetCallerUserProfile.ts": "React Query hook that fetches the authenticated caller's user profile with flash-prevention logic (custom isLoading and isFetched derived from actor state).",
+  "frontend/src/hooks/useSaveCallerUserProfile.ts": "Mutation hook that saves the caller's user profile to the backend and invalidates the currentUserProfile query cache on success.",
+  "frontend/src/hooks/useGetAllPhotos.ts": "React Query hook that fetches all photos from the backend using getAllPhotos, keyed as 'allPhotos' for cache invalidation.",
+  "frontend/src/hooks/useGetUserProfile.ts": "React Query hook that fetches a user profile by principal string, with 5-minute stale time and graceful error handling for invalid principals.",
+  "frontend/src/hooks/useUploadPhoto.ts": "Mutation hook that converts image bytes to an ExternalBlob (with explicit ArrayBuffer cast to satisfy type constraints) with optional progress tracking, calls uploadPhoto on the backend, and invalidates the allPhotos cache on success.",
+  "frontend/src/hooks/useQueries.ts": "Barrel re-export file that consolidates all feature-specific query and mutation hooks for convenient importing.",
+  "frontend/src/index.css": "Global styles with OKLCH warm neutral color system (amber accents, warm grays), Sora display font and Inter body font imports, and Tailwind base/components/utilities layers.",
+  "frontend/tailwind.config.js": "Extended Tailwind config with Sora/Inter font families, amber accent color tokens, warm neutral palette, refined border-radius scale, and shadow utilities.",
+  "frontend/index.html": "HTML entry point with updated page title \"SnapShare — Share Your Moment\" and a meta description."
+}

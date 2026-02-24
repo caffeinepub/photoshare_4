@@ -1,0 +1,34 @@
+{
+  "kind": "build_request",
+  "title": "Change 'world' to 'moment' in page title",
+  "projectName": "SnapShare",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-6",
+      "text": "In frontend/index.html, change the page title from 'SnapShare — Share Your World' to 'SnapShare — Share Your Moment'.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "Can you change the word 'world' to 'moment'"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The browser tab title reads 'SnapShare — Share Your Moment'.",
+        "The word 'World' no longer appears in the page title tag."
+      ]
+    }
+  ],
+  "constraints": [],
+  "nonGoals": [
+    "Changing any other text or content on the site.",
+    "Modifying the meta description or any other HTML attributes."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

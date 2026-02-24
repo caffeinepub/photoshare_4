@@ -1,0 +1,88 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 5,
+  "summary": "A photo-sharing website where users can sign in, upload photos, and others can view and download them.",
+  "architectural_notes": [],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-implement-internet-identity-based-authentication-so-users-can-sign-in-and-sign-out-of-the-platform",
+      "title": "Implement Internet Identity-based authentication so users can sign in and sign out of the platform.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-allow-authenticated-users-to-upload-photos-with-an-optional-title-and-description-store-photo-metadata-uploader-principal-title-description-upload-timestamp-and-the-image-data-on-the-backend",
+      "title": "Allow authenticated users to upload photos with an optional title and description. Store photo metadata (uploader principal, title, description, upload timestamp) and the image data on the backend.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-display-all-uploaded-photos-in-a-public-gallery-feed-visible-to-every-visitor-showing-each-photo-with-its-title-uploader-identity-and-upload-date",
+      "title": "Display all uploaded photos in a public gallery feed visible to every visitor, showing each photo with its title, uploader identity, and upload date.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-allow-any-visitor-authenticated-or-not-to-download-any-photo-from-the-gallery-by-clicking-a-download-button-on-the-photo-card-or-detail-view",
+      "title": "Allow any visitor (authenticated or not) to download any photo from the gallery by clicking a 'Download' button on the photo card or detail view.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-design-a-clean-modern-visual-theme-inspired-by-photography-and-creativity-warm-neutral-tones-off-white-warm-gray-soft-amber-accents-bold-sans-serif-typography-and-a-masonry-or-card-grid-gallery-layout-apply-the-theme-consistently-across-all-pages-and-components",
+      "title": "Design a clean, modern visual theme inspired by photography and creativity: warm neutral tones (off-white, warm gray, soft amber accents), bold sans-serif typography, and a masonry or card-grid gallery layout. Apply the theme consistently across all pages and components.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-in-frontend-index-html-change-the-page-title-from-snapshare-share-your-world-to-snapshare-share-your-moment",
+      "title": "In frontend/index.html, change the page title from 'SnapShare — Share Your World' to 'SnapShare — Share Your Moment'.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "User authentication (sign in / sign up)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Photo upload and sharing functionality",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Photo gallery/feed for all users to view shared photos",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Photo download functionality",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "PhotoShare",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}
